@@ -106,3 +106,7 @@ Once the node is running, you can use these interactive commands:
 - `type` - Display connection information for all connected peers (peer ID, direction, multiaddr)
 - `knownpeers` - Discover and list all peers found via DHT peer discovery
 - `quit` or `exit` - Gracefully shut down the node
+
+## Future Work:
+
+Make it work for symmetric NATs.
